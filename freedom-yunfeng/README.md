@@ -10,6 +10,7 @@
 - `dist/favicon.svg`、`dist/robots.txt`、`dist/sitemap.xml`：站点图标与搜索引擎元数据。
 
 研究清单仅写入访客自己的浏览器 `localStorage`，不会上传。案例保留原始来源链接，Linda Raschke 的图表被标注为教学示例，并非一笔经证实的实际交易。
+“优秀交易员”导航及案例区入口直接链接到外部的 [Trader-Archives](https://suoha888.github.io/Trader-Archives/) 总站；该站收录熬鹰等交易员档案。
 
 ## 本地查看
 
